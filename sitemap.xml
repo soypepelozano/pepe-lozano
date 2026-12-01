@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://soypepelozano.github.io/pepe-lozano/vender-sin-ser-vendedor/</loc>
+    <lastmod>2026-12-01T03:11:10.944Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://soypepelozano.github.io/pepe-lozano/ebook-ia/</loc>
     <lastmod>2026-12-01T03:11:03.636Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -8,11 +13,6 @@
   <url>
     <loc>https://soypepelozano.github.io/pepe-lozano/</loc>
     <lastmod>2026-12-01T03:10:57.572Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://soypepelozano.github.io/pepe-lozano/vender-sin-ser-vendedor/</loc>
-    <lastmod>2026-12-01T03:10:53.717Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
