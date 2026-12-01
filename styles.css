@@ -247,6 +247,7 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 .flags span{display:inline-flex;align-items:center;gap:8px}
 .flags img{width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px rgba(16,35,63,.12)}
 @media(max-width:900px){.tgrid{grid-template-columns:1fr}.teachcta{grid-template-columns:1fr}.teachcta .cta{justify-content:flex-start}}
+.cases .tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}.cases .tab.on small{color:var(--gold)}
 /* ---------- WA FLOAT + REVEAL ---------- */
 .wa{position:fixed;right:20px;bottom:20px;z-index:90;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .2s}
 .wa:hover{transform:scale(1.08)}.wa svg{width:30px;height:30px;fill:#fff}
