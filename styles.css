@@ -111,8 +111,8 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .about p b{color:var(--ink)}
 .creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .creds span{border:1.5px solid var(--ink);border-radius:40px;padding:5px 13px;font-size:13px;font-weight:600}
-.certs{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
-.certs img{height:52px;width:auto;object-fit:contain}
+.certs{display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.certs img{height:88px;width:auto;object-fit:contain}
 @media(max-width:900px){.about .grid{grid-template-columns:1fr}.about .frame{max-width:420px}}
 
 /* ---------- BUSINESSES ---------- */
@@ -132,25 +132,6 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .bz a.go{font-weight:700;text-decoration:none;color:var(--ink);display:inline-flex;gap:8px;align-items:center}
 .bz a.go:hover{color:var(--c)}
 @media(max-width:900px){.bizgrid{grid-template-columns:1fr}}
-
-/* ---------- TALKS ---------- */
-.talks{color:#fff;overflow:hidden}
-.talks .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-.topics{display:grid;gap:14px}
-.topic{background:rgba(255,255,255,.07);border:1px solid var(--lined);border-radius:16px;padding:20px 22px;display:grid;grid-template-columns:46px 1fr;gap:16px;transition:background .25s,border-color .25s;backdrop-filter:blur(4px)}
-.topic:hover{background:rgba(242,168,29,.1);border-color:rgba(242,168,29,.5)}
-.topic .n{font-family:var(--fd);font-style:italic;font-size:30px;color:var(--gold);line-height:1}
-.topic b{font-family:var(--fd);font-size:20px;display:block;margin-bottom:4px;font-weight:600}
-.topic span{font-size:15px;color:#C4CEDD}
-.formats{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
-.formats span{border:1px solid rgba(242,168,29,.5);color:var(--gold);padding:7px 14px;border-radius:40px;font-size:14px;font-weight:600}
-.edu{display:grid;gap:12px;margin-top:8px}
-.edu>div{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid var(--lined);border-left:3px solid var(--gold);border-radius:14px;padding:10px 16px 10px 10px}
-.edu .lg{flex:none;width:96px;height:64px;background:#fff;border-radius:10px;display:grid;place-items:center;padding:6px}
-.edu .lg img{max-height:52px;max-width:84px;width:auto}
-.edu b{display:block;font-family:var(--fd);font-size:17px;line-height:1.25}
-.edu small{display:block;font-size:13.5px;color:#C4CEDD;line-height:1.4;margin-top:2px}
-@media(max-width:900px){.talks .grid{grid-template-columns:1fr}}
 
 /* ---------- SERVICES ---------- */
 .svc .head{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;margin-bottom:44px}
@@ -245,6 +226,27 @@ footer a{text-decoration:none;color:#C4CEDD}footer a:hover{color:var(--gold)}
 footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;font-size:13px}
 @media(max-width:860px){footer .top{grid-template-columns:1fr 1fr}}
 
+.teach{background:var(--paper2)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.tc{background:#fff;border-radius:20px;padding:26px;border:1px solid var(--line);border-top:5px solid var(--gold)}
+.tc .lg{height:96px;display:flex;align-items:center;margin-bottom:14px}
+.tc .lg img{max-height:90px;max-width:200px;width:auto}
+.tc h3{font-size:21px;line-height:1.2}
+.tc .role{color:var(--coral);font-weight:700;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;margin:8px 0 12px}
+.tc ul{list-style:none}
+.tc li{padding:10px 0;border-top:1px solid var(--line)}
+.tc li b{display:block;font-family:var(--fd);font-size:17px;font-weight:600}
+.tc li span{color:var(--soft);font-size:14px}
+.teachcta{margin-top:28px;display:grid;grid-template-columns:1.3fr .7fr;gap:26px;background:var(--ink);color:#fff;border-radius:22px;padding:34px;align-items:center}
+.teachcta h3{font-size:26px;margin-bottom:8px}.teachcta p{color:#C4CEDD}
+.teachcta .cta{margin-top:0;justify-content:flex-end}
+.testi{background:#fff}.testi .q{background:var(--paper)}
+.presence{background:#fff}
+.svc{background:#fff}
+.cases{background:var(--paper)!important}.cases .case{background:#fff}.cases .tab{background:#fff}
+.flags span{display:inline-flex;align-items:center;gap:8px}
+.flags img{width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px rgba(16,35,63,.12)}
+@media(max-width:900px){.tgrid{grid-template-columns:1fr}.teachcta{grid-template-columns:1fr}.teachcta .cta{justify-content:flex-start}}
 /* ---------- WA FLOAT + REVEAL ---------- */
 .wa{position:fixed;right:20px;bottom:20px;z-index:90;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .2s}
 .wa:hover{transform:scale(1.08)}.wa svg{width:30px;height:30px;fill:#fff}
