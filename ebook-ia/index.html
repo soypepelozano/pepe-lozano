@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<!-- BASE:START (managed by Coding Agent — do not edit) -->
+<base href="/pepe-lozano/ebook-ia/">
+<!-- BASE:END -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- SEO Meta Tags -->
+<title>ChatGPT, Claude, Gemini, Grok y Muse: cuál usar y cómo | Ebook de Pepe Lozano</title>
+<meta name="description" content="Descubre cuál asistente de IA usar para cada tarea: ChatGPT, Claude, Gemini, Grok y Muse comparados, con 10 sectores y más de 60 prompts listos para copiar. Ebook en PDF, $199 MXN." />
+<meta property="og:title" content="ChatGPT, Claude, Gemini, Grok y Muse: cuál usar y cómo" />
+<meta property="og:description" content="Ebook de Pepe Lozano: comparativa de 5 asistentes de IA, 10 sectores y más de 60 prompts. $199 MXN." />
+<meta property="og:image" content="https://lh3.googleusercontent.com/d/1139cwwv7mn4OD8vUQRc5dcgapJ6L2MVv" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="ChatGPT, Claude, Gemini, Grok y Muse: cuál usar y cómo" />
+<meta name="twitter:description" content="Ebook de Pepe Lozano: comparativa de 5 asistentes de IA, 10 sectores y más de 60 prompts. $199 MXN." />
+<meta name="twitter:image" content="https://lh3.googleusercontent.com/d/1139cwwv7mn4OD8vUQRc5dcgapJ6L2MVv" />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-mx3zjxrt-hh5er";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://app.jugodelimon.com.mx/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=10072');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='mQtUUd';
+  var apiBase='https://app.jugodelimon.com.mx';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='mQtUUd';
+  var apiBase='https://app.jugodelimon.com.mx';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="nav"><div class="in"><a class="brand" href="https://soypepelozano.github.io/pepe-lozano/"><i>PL</i><b>Pepe Lozano</b></a><a class="btn" href="https://app.jugodelimon.com.mx/p/vPj63v5">Comprar ebook · $199</a></div></div>
+
+<header class="hero"><div class="in">
+<div><span class="pain">¿TE SUENA FAMILIAR?</span>
+<h1>No te falta inteligencia artificial. <s>Te sobra prueba y error.</s> <span>Aprende cuál usar y cómo pedirle.</span></h1>
+<p class="lead">Cada semana pierdes horas probando herramientas, corrigiendo respuestas genéricas y volviendo a empezar. En 45 páginas te muestro qué IA usar para cada tarea y te doy los prompts exactos para que el trabajo salga bien en minutos.</p>
+<ul class="swap">
+<li><span class="x">Pagar una IA que no aprovechas</span><span class="ar">→</span><span class="ok">Saber cuál te conviene</span></li>
+<li><span class="x">Respuestas genéricas</span><span class="ar">→</span><span class="ok">+60 prompts listos para copiar</span></li>
+<li><span class="x">Tutoriales que no aplican a tu trabajo</span><span class="ar">→</span><span class="ok">Ejemplos para 10 sectores</span></li>
+</ul>
+<div class="pricebox"><a class="btn big" href="https://app.jugodelimon.com.mx/p/vPj63v5">Quiero ser más productivo</a><div class="pr"><b>$199</b><small>MXN · pago único · PDF al instante<br>Menos que un mes de ChatGPT Plus</small></div></div>
+<p class="trust">Escrito por <b>Pepe Lozano</b>, consultor de marketing digital e IA desde 2011, catedrático en la Anáhuac e instructor en la UNAM.</p></div>
+<div class="stage">
+<img class="cv2" src="https://lh3.googleusercontent.com/d/1139cwwv7mn4OD8vUQRc5dcgapJ6L2MVv" alt="Portada del ebook ChatGPT, Claude, Gemini, Grok y Muse: cuál usar y cómo">
+<div class="bub bu b1"><small>TÚ</small>¿Qué IA uso para mi propuesta comercial?<span class="typing"><i></i><i></i><i></i></span></div>
+<div class="bub ba b2"><img src="https://lh3.googleusercontent.com/d/1p5fJmQX8zAW9P_8O3H4RUSAfJ1ZqTwvx" alt=""><div><small>CLAUDE</small>Yo la redacto y te la entrego en Word.</div></div>
+<div class="bub ba b3"><img src="https://lh3.googleusercontent.com/d/15BGA7d_iBPsJ0WU-lh5Sn6shnhG64D8m" alt=""><div><small>GROK</small>Y yo te digo qué es tendencia hoy.</div></div>
+<div class="bub ba b4"><img src="https://lh3.googleusercontent.com/d/19yqSrEZpb9yBBUdpRO25HVw-RnAEJVCA" alt=""><div><small>MUSE</small>Yo agendo la reunión con tu cliente.</div></div>
+</div>
+</div></header>
+
+<section class="scene"><div class="c"><img src="https://app.jugodelimon.com.mx/objects/generated-images/738/1795626735555-a31265d46a15dfd4.png" alt="Profesionista trabajando con cinco asistentes de inteligencia artificial">
+<p>Imagina tener un equipo que <b>resume, redacta, investiga, crea y hace pendientes por ti</b>. Este libro te enseña a dirigirlo.</p></div></section>
+
+<section class="alt"><div class="c">
+<div class="center"><span class="eyebrow">CONOCE AL EQUIPO</span><h2>Cinco asistentes, cinco personalidades</h2><p class="sub">Cada uno gana en su terreno. El libro te enseña cuándo usar cada uno y cómo combinarlos.</p></div>
+<div class="team"><div class="bot" style="--c:#10A37F"><div class="sv"><img src="https://lh3.googleusercontent.com/d/13i11wgCuOzUWRHQyELRcOdGE3lueyv-b" alt="Robot de ChatGPT" style="width:100%;display:block"></div><b>ChatGPT</b><i>El todoterreno</i><p>Texto, imágenes, voz e investigación en una sola app.</p></div><div class="bot" style="--c:#D97757"><div class="sv"><img src="https://lh3.googleusercontent.com/d/1p5fJmQX8zAW9P_8O3H4RUSAfJ1ZqTwvx" alt="Robot de Claude" style="width:100%;display:block"></div><b>Claude</b><i>El redactor y analista</i><p>Documentos largos, propuestas y entregables listos para enviar.</p></div><div class="bot" style="--c:#2F6BF2"><div class="sv"><img src="https://lh3.googleusercontent.com/d/1iO-W9H8l0VupdYVXCe69Ah0LLzjF3-0h" alt="Robot de Gemini" style="width:100%;display:block"></div><b>Gemini</b><i>El conectado</i><p>Vive dentro de Gmail, Docs, Drive, Calendar y YouTube.</p></div><div class="bot" style="--c:#18181C"><div class="sv"><img src="https://lh3.googleusercontent.com/d/15BGA7d_iBPsJ0WU-lh5Sn6shnhG64D8m" alt="Robot de Grok" style="width:100%;display:block"></div><b>Grok</b><i>El reportero</i><p>Noticias y tendencias en tiempo real desde X y la web.</p></div><div class="bot" style="--c:#7C5CFF"><div class="sv"><img src="https://lh3.googleusercontent.com/d/19yqSrEZpb9yBBUdpRO25HVw-RnAEJVCA" alt="Robot de Muse" style="width:100%;display:block"></div><b>Muse</b><i>El asistente personal</i><p>Hace tus pendientes: reservas, compras y correos, incluso por WhatsApp.</p></div></div>
+</div></section>
+
+<section><div class="c">
+<span class="eyebrow">EL PROBLEMA Y SU SOLUCIÓN</span>
+<h2>Cinco razones por las que la IA todavía no te ahorra tiempo</h2>
+<p class="sub">No es falta de herramientas: es que nadie te explicó cuál usar ni cómo pedirle las cosas. Esto es lo que suele pasar y lo que vas a hacer distinto.</p>
+<div class="ps"><div class="row"><div class="pb"><small>TE PASA</small><b>Pagas una IA y solo la usas para “preguntarle cosas”</b></div><div class="ar">→</div><div class="sol"><small>LO RESUELVES</small><b>Aprovechas las seis habilidades</b><span>Capítulo 05: resumir, aprender, crear, analizar datos, investigar y automatizar, con prompts listos.</span></div></div><div class="row"><div class="pb"><small>TE PASA</small><b>No sabes si te conviene ChatGPT, Claude, Gemini, Grok o Muse</b></div><div class="ar">→</div><div class="sol"><small>LO RESUELVES</small><b>Eliges con criterio</b><span>Capítulos 03 y 04: fichas de cada asistente, tabla de fortalezas y una guía de “¿cuál elijo?”.</span></div></div><div class="row"><div class="pb"><small>TE PASA</small><b>Las respuestas te salen genéricas y pierdes tiempo corrigiendo</b></div><div class="ar">→</div><div class="sol"><small>LO RESUELVES</small><b>Pides bien a la primera</b><span>Capítulo 07: la fórmula ROCTF, plantillas para copiar y cómo delegar a un agente.</span></div></div><div class="row"><div class="pb"><small>TE PASA</small><b>Ves ejemplos que no tienen nada que ver con tu trabajo</b></div><div class="ar">→</div><div class="sol"><small>LO RESUELVES</small><b>Ejemplos de tu sector</b><span>Capítulo 06: 10 sectores, 40 prompts y un caso práctico en cada uno.</span></div></div><div class="row"><div class="pb"><small>TE PASA</small><b>Te preocupa la privacidad o equivocarte con un agente que compra por ti</b></div><div class="ar">→</div><div class="sol"><small>LO RESUELVES</small><b>Usas la IA con seguridad</b><span>Capítulo 08: cinco reglas de privacidad, verificación y límites para agentes.</span></div></div></div>
+<div class="ctab"><a class="btn big" href="https://app.jugodelimon.com.mx/p/vPj63v5">Quiero resolver esto · $199 MXN</a><p>Pago único con tarjeta. Recibes el PDF al terminar.</p></div>
+</div></section>
+
+<section class="peek"><div class="c">
+<div class="center"><span class="eyebrow" style="color:var(--sun)">MIRA POR DENTRO</span><h2>Así son las páginas que vas a recibir</h2><p class="sub">Páginas reales del ebook, sin retoques. Fichas claras, tablas comparativas y prompts que copias tal cual.</p></div>
+<div class="pages">
+<div class="pg"><img src="https://lh3.googleusercontent.com/d/1fluua0ozFuFcWfWFhVgwmsZ91LlMNLPr" alt="Página 12 del ebook: ficha de Claude"><b>Una ficha por asistente</b><span>Características, beneficios, planes y un prompt para probarlo hoy.</span></div>
+<div class="pg"><img src="https://lh3.googleusercontent.com/d/1ZB1ezUExvY71rP4nAXawsDspEGSt5odb" alt="Página 18 del ebook: en qué destaca cada uno"><b>Comparativa lado a lado</b><span>En qué destaca cada uno, en una sola tabla.</span></div>
+<div class="pg"><img src="https://lh3.googleusercontent.com/d/13N-eyFPMrBpKrwGaWIoMQBW1ylYEPwfi" alt="Página 22 del ebook: habilidades de resumir y aprender"><b>Seis habilidades</b><span>Prompts listos para resumir, aprender, crear, analizar, investigar y automatizar.</span></div>
+<div class="pg"><img src="https://lh3.googleusercontent.com/d/1VhBPSclVdf0OgUclu4Q3i-Gl1nStxkEn" alt="Página 30 del ebook: sector restaurantes y cafeterías"><b>Tu sector, paso a paso</b><span>Tareas, prompts y un caso práctico en cada uno de los 10 sectores.</span></div>
+</div>
+<div class="ctab"><a class="btn big" href="https://app.jugodelimon.com.mx/p/vPj63v5">Quiero las 45 páginas</a></div>
+</div></section>
+
+<section class="alt"><div class="c two">
+<div><span class="eyebrow">PROMPTS LISTOS, NO TEORÍA</span><h2>Copia, cambia los corchetes y úsalo hoy</h2>
+<p class="sub" style="margin-bottom:16px">Cada ejemplo trae el prompt completo y la herramienta con la que funciona mejor. Casi todo sirve en los planes gratuitos.</p>
+<ul class="checks"><li>Más de 60 prompts para copiar y adaptar</li><li>Un caso práctico en cada sector</li><li>Plantilla universal y plantilla para delegar a un agente</li></ul></div>
+<div class="prompt"><small>REVISAR UNA PROPUESTA <em>Claude</em></small>“Te comparto mi propuesta comercial [archivo]. Actúa como un cliente exigente: señala las 5 debilidades más importantes, ordénalas por gravedad y reescribe solo el resumen ejecutivo.”</div>
+</div></section>
+
+<section><div class="c">
+<span class="eyebrow">LO QUE VAS A DOMINAR</span>
+<h2>Nueve capítulos, de cero a usar la IA con criterio</h2>
+<p class="sub">Desde qué es un agente hasta un plan de 30 días para volverlo hábito.</p>
+<div class="mod"><div class="m"><small>CAPÍTULO 01</small><b>Introducción</b><p>Qué aprenderás y cómo sacarle provecho al libro aunque tengas prisa.</p></div><div class="m"><small>CAPÍTULO 02</small><b>Breve introducción a la IA</b><p>IA generativa, la diferencia entre chatbot y agente, y sus límites.</p></div><div class="m"><small>CAPÍTULO 03</small><b>Conoce al equipo</b><p>Una ficha por asistente: características, beneficios, planes y para quién es.</p></div><div class="m"><small>CAPÍTULO 04</small><b>Comparativa: ¿cuál elijo?</b><p>Planes en dólares, fortalezas lado a lado y cómo combinarlos en un día de trabajo.</p></div><div class="m"><small>CAPÍTULO 05</small><b>Las seis habilidades</b><p>Resumir, aprender, crear, analizar, investigar y automatizar, con prompts.</p></div><div class="m"><small>CAPÍTULO 06</small><b>La IA en tu sector</b><p>Escuela, casa, oficina, marketing, restaurantes, salud, comercio, despachos, inmobiliario y emprendedores.</p></div><div class="m"><small>CAPÍTULO 07</small><b>Peticiones efectivas</b><p>La fórmula ROCTF, técnicas avanzadas y plantillas para copiar.</p></div><div class="m"><small>CAPÍTULO 08</small><b>Uso responsable</b><p>Privacidad, verificación y permisos para agentes.</p></div><div class="m"><small>CAPÍTULO 09</small><b>Tu plan de 30 días</b><p>Cuatro semanas, 15 minutos al día, para volverlo hábito.</p></div></div>
+<div class="ctab"><a class="btn big" href="https://app.jugodelimon.com.mx/p/vPj63v5">Quiero el ebook completo</a></div>
+</div></section>
+
+<section class="alt"><div class="c">
+<div class="center"><span class="eyebrow">TODO LO QUE RECIBES</span><h2>Un ebook para usar, no solo para leer</h2></div>
+<div class="inc">
+<div><strong>Ebook en PDF</strong><span>45 páginas ilustradas, listas para leer en el celular o imprimir.</span></div>
+<div><strong>Comparativa 2026</strong><span>Planes y precios de los cinco asistentes y su disponibilidad en México.</span></div>
+<div><strong>10 sectores</strong><span>40 prompts sectoriales y un caso práctico en cada sector.</span></div>
+<div><strong>Plan de 30 días</strong><span>Quince minutos al día para que la IA se vuelva parte de tu rutina.</span></div>
+</div></div></section>
+
+<section><div class="c">
+<div class="for">
+<div class="yes"><h3>Es para ti si…</h3><ul><li>Estudias, trabajas en oficina o tienes un negocio y quieres hacer más en menos tiempo.</li><li>Ya usas una IA pero sientes que no le sacas provecho.</li><li>Quieres saber en cuál vale la pena pagar un plan.</li></ul></div>
+<div class="no"><h3>No es para ti si…</h3><ul><li>Buscas un curso técnico de programación con IA.</li><li>Esperas que la IA haga todo sin revisar lo que entrega.</li><li>Ya dominas los cinco asistentes y sus planes.</li></ul></div>
+</div>
+<div class="uses">
+<div class="use"><img src="https://app.jugodelimon.com.mx/objects/generated-images/738/1795626776872-5dd4cf88f77aa3e8.png" alt="Dueño de cafetería trabajando con asistentes de IA"><div><b>En tu negocio</b><span>Menús, fotos de producto, costeo de recetas, respuestas a reseñas y seguimiento a clientes.</span></div></div>
+<div class="use"><img src="https://app.jugodelimon.com.mx/objects/generated-images/738/1795626792887-a1c964885e83dfc7.png" alt="Estudiante aprendiendo con asistentes de IA"><div><b>En tus estudios y tu trabajo</b><span>Resúmenes, planes de estudio, investigación con fuentes y presentaciones en minutos.</span></div></div>
+</div></div></section>
+
+<section class="alt"><div class="c two me">
+<div><img src="https://lh3.googleusercontent.com/d/1BJd8sXq2IRYaQSziA1YW10nOcJMz36vx" alt="Pepe Lozano, autor del ebook"></div>
+<div><span class="eyebrow">TU AUTOR</span><h2>Quién te lo cuenta</h2>
+<p>Soy <b>Pepe Lozano</b>. Trabajo en marketing digital desde 2011: más de 15 años ayudando a empresas a vender más con Google Ads, Meta Ads, SEO, comercio electrónico y, hoy, agentes de inteligencia artificial que atienden y venden por WhatsApp, Instagram y sitios web.</p>
+<p>He sido catedrático de la Universidad Anáhuac México Sur, instructor de talleres en la División de Educación Continua de la FCA UNAM y conferencista en Arkansas State University Campus Querétaro. Uso a diario las cinco herramientas de este libro con mis clientes; lo escribí para que elijas con criterio y no pierdas tiempo probando a ciegas.</p>
+<div class="creds">
+<div class="cr"><b>15+</b><span>años en marketing digital</span></div>
+<div class="cr"><b>10</b><span>países con clientes</span></div>
+<div class="cr"><b>Anáhuac · UNAM</b><span>catedrático e instructor</span></div>
+<div class="cr"><b>4</b><span>certificaciones y alianzas</span></div>
+</div>
+<div class="tags"><span>Google Ads Search Certified</span><span>Manychat Agency Partner</span><span>Chatbot Builder A.I. Pro Builder</span><span>Tiendanube Partner</span><span>Fundador de Social Media México Consultoría</span><span>Fundador de Jugo de Limón</span></div>
+<p style="margin-top:12px;font-size:14px;color:var(--soft)">Clientes en México, Estados Unidos, Canadá, Inglaterra, España, Argentina, Chile, Perú, Ecuador y Costa Rica.</p>
+<p style="margin-top:16px"><a class="btn" href="https://app.jugodelimon.com.mx/p/vPj63v5">Comprar el ebook</a> <a href="https://soypepelozano.github.io/pepe-lozano/" style="margin-left:14px;font-weight:700;color:var(--ink)">Conoce más sobre mí →</a></p></div>
+</div></section>
+
+<section class="buy" id="comprar"><div class="c center">
+<span class="eyebrow" style="color:var(--sun)">ACCESO INMEDIATO</span>
+<h2>Haz que la IA trabaje para ti desde hoy</h2>
+<p class="sub">Pago único en pesos mexicanos. Descargas el PDF en cuanto termina tu pago.</p>
+<div class="offer">
+<div class="l"><img src="https://lh3.googleusercontent.com/d/1139cwwv7mn4OD8vUQRc5dcgapJ6L2MVv" alt="Portada del ebook"></div>
+<div class="r"><h3>ChatGPT, Claude, Gemini, Grok y Muse: cuál usar y cómo</h3>
+<div class="price">$199 <small>MXN</small></div>
+<ul class="checks" style="margin:14px 0"><li>Ebook completo en PDF (45 páginas)</li><li>Comparativa de planes y fortalezas 2026</li><li>Más de 60 prompts listos para copiar</li><li>Licencia de uso personal</li></ul>
+<a class="btn big" href="https://app.jugodelimon.com.mx/p/vPj63v5">Comprar ahora · $199 MXN</a>
+<p class="note">Pago seguro con tarjeta a través de Stripe.</p></div>
+</div>
+<div class="pack"><span><b>Llévate los 2 ebooks por $299 MXN</b> · Suma “Vender sin ser vendedor” y ahorra $99.</span><a class="btn" href="https://app.jugodelimon.com.mx/p/UZDk53">Quiero el paquete</a></div>
+</div></section>
+
+<section><div class="faq">
+<div class="center"><h2>Preguntas frecuentes</h2></div>
+<div><h3>¿Necesito pagar alguna IA para usar el libro?</h3><p>No. Casi todos los ejemplos funcionan en los planes gratuitos, y el libro te dice cuándo vale la pena pagar uno.</p></div>
+<div><h3>¿Muse está disponible en México?</h3><p>Sí. Muse, el agente de Meta, llegó a México el 5 de noviembre de 2026 en español. El libro explica qué puede hacer y qué permisos cuidar.</p></div>
+<div><h3>¿Los precios de las herramientas están en pesos?</h3><p>En el libro están en dólares americanos (USD), como los publican las plataformas. Si pagas en pesos, el cargo puede variar por el tipo de cambio y los impuestos.</p></div>
+<div><h3>¿Necesito conocimientos técnicos?</h3><p>No. Está escrito para estudiantes, profesionistas y dueños de negocio, sin programación.</p></div>
+<div><h3>¿Cómo recibo el libro?</h3><p>Al terminar tu pago aparece la página de descarga con el PDF. Guárdalo en tu dispositivo.</p></div>
+<div><h3>¿Tengo dudas antes de comprar?</h3><p>Escríbeme a <a href="mailto:jose.lozano@socialmedia-mex.com" style="color:var(--coral);font-weight:700">jose.lozano@socialmedia-mex.com</a> y te respondo.</p></div>
+</div></section>
+
+<section class="final"><div class="c">
+<div class="bots"><div><img src="https://lh3.googleusercontent.com/d/13i11wgCuOzUWRHQyELRcOdGE3lueyv-b" alt="Robot de ChatGPT" style="width:100%;display:block"></div><div><img src="https://lh3.googleusercontent.com/d/1p5fJmQX8zAW9P_8O3H4RUSAfJ1ZqTwvx" alt="Robot de Claude" style="width:100%;display:block"></div><div><img src="https://lh3.googleusercontent.com/d/1iO-W9H8l0VupdYVXCe69Ah0LLzjF3-0h" alt="Robot de Gemini" style="width:100%;display:block"></div><div><img src="https://lh3.googleusercontent.com/d/15BGA7d_iBPsJ0WU-lh5Sn6shnhG64D8m" alt="Robot de Grok" style="width:100%;display:block"></div><div><img src="https://lh3.googleusercontent.com/d/19yqSrEZpb9yBBUdpRO25HVw-RnAEJVCA" alt="Robot de Muse" style="width:100%;display:block"></div></div>
+<h2>Cinco asistentes. Una sola meta: que trabajes mejor.</h2><p class="sub" style="margin-left:auto;margin-right:auto">Comparativa, 10 sectores, más de 60 prompts y un plan de 30 días. Todo por $199 MXN.</p><a class="btn big" href="https://app.jugodelimon.com.mx/p/vPj63v5">Quiero mi ebook</a></div></section>
+
+<footer><img src="https://lh3.googleusercontent.com/d/18IlyDUFzXct6ShEa6ZBolJ51xcIle5Wd" alt="Social Media México Consultoría"><br><a href="https://soypepelozano.github.io/pepe-lozano/">Pepe Lozano</a> · consultor, conferencista y autor · con el respaldo de Social Media México Consultoría<br><a href="mailto:jose.lozano@socialmedia-mex.com">jose.lozano@socialmedia-mex.com</a><br><span style="font-size:12px;opacity:.7">ChatGPT, Claude, Gemini, Grok y Muse son marcas de sus respectivos dueños. Este ebook no está patrocinado ni avalado por ellas.</span></footer>
+
+<div class="sticky"><span>Ebook IA: cuál usar y cómo<br><b style="color:var(--sun)">$199 MXN</b></span><a class="btn" href="https://app.jugodelimon.com.mx/p/vPj63v5">Comprar</a></div>
+</body></html>
