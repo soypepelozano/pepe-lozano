@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soypepelozano.github.io/pepe-lozano/sitemap.xml
